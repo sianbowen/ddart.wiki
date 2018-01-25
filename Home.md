@@ -1,5 +1,17 @@
 Welcome to the ddart wiki!
 
+The Challenge
+We challenge you to develop a piece of digital art to capture the essence of internal displacement –, the nature of the movement, the challenges facing IDPs and/or the processes we use to capture the information. 
+
+Appropriate digital art could be
+
+•	an online game
+•	an animation
+•	a digital story telling platform
+•	a Virtual and Augmented reality project
+
+BACKGROUND
+
 The 20th anniversary of the Guiding Principles which is celebrated in 2018, constitutes a unique opportunity to raise awareness of the phenomenon of internal displacement. 
 
 Millions of people are forced to flee their homes or places of habitual residence each year, including in the context of conflict, violence, development projects, disasters and climate change, and remain displaced within their countries of residence. Millions more live in situations of protracted displacement or face chronic displacement risk.
@@ -34,15 +46,33 @@ Attaining a durable solution to internal displacement is a process that can be a
 •	in the area where IDPs have taken refuge (local integration); or
 •	elsewhere in the country (relocation)
 
-The Challenge
-We challenge you to develop a piece of digital art to capture the essence of internal displacement –, the nature of the movement, the challenges facing IDPs and/or the processes we use to capture the information. 
+HOW WE GATHER DATA/INFORMATION
 
-Appropriate digital art could be
+IDMC obtains data on displacement from a variety of different sources. In the last few years alone, we’ve analysed data from more than 1,500 different data sources. 
 
-•	an online game
-•	an animation
-•	a digital story telling platform
-•	a Virtual and Augmented reality project
+IDMC’s team of monitoring experts then analyse the data and, when possible, map it onto the corresponding part of our data model (See link to images)
 
-Drivers of displacement
+Sometimes the data corresponds directly, such as when our providers collect information on the number of displaced people in a given location at a given point in time, or the number of people who have been displaced since the occurrence of a disaster. Other times, especially to account for gaps, we have to transform the data in order to produce our basic displacement metrics. This when we bring all of the raw data into common units of analysis, such as the number of new displacements or returns during a given period of time or the number of displaced people as of a specific moment in time. For example, in many cases we have to convert “households”, “homes” and “families” into an estimated number of displaced people.
+
+Sometimes we have to do transform the data in other ways in order to map it onto our data model and produce our basic metrics. For example, we sometimes have to produce a rough estimate in the number of new displacements from time series data about IDP stock data: for example, an increase in the number of IDPs may indicate that there have been new displacements. 
+
+Contextual analysis, validation and annotation
+These mathematical processes represent just the first step in our analysis. Next, we cross-reference our results with a review of the meta-data and with contextual analysis. Very often an increase in the number of IDPs does not represent new displacements; instead it results from changes in measurement, such as when data collectors expand their coverage. Sometimes a decrease in IDP figures represents decreased coverage or a change in policy, such as when authorities “de-register” people who had previously been characterised as IDPs.
+
+From the contextual analysis, we assess whether the conditions “on the ground” justify or contradict what the numbers initially tell us. This process often involves several rounds of calls and e-mail exchanges with our data providers as well as other partners who are closer to the ground. Sometimes this work involves field missions by IDMC staff. Either way, IDMC always assesses whether the narrative suggested by the data corresponds with what we know about that particular situation.
+
+Once the steps above have occurred, the initial working estimates are reviewed internally by other IDMC staff and externally by partners and other experts. This review process may result in revisions of the working estimates or the addition of caveats and annotations.
+
+When IDMC produces its country-level IDP figures, particularly for displacement caused by conflict and violence, we also publish a detailed “Figures analysis” that explains the methodology we used to produce the estimates as well as contextual information, information about our sources’ data-collection methodology as well as any significant caveats attached to the figures. Furthermore, IDMC also publishes the date that the data was last updated via field-based data-collection or verification exercises as well as a multi-dimensional confidence assessment for the different metrics.
+
+BASIC DISPLACEMENT METRICS
+
+The two most well know metrics IDMC publishes are: 1) the number of people displaced at a given moment in time (usually 31 December); and 2) the number of (new) displacements that have occurred during the course of a given year. These two metrics are analogous to the concepts of prevalence and incidence•	
+
+Prevalence refers to the number of people or the fraction of the population affected at a specific point in time. This corresponds with IDMC’s figures for the total number of IDPs in a country as of 31 December. 
+
+Incidence refers to the number of new individuals displaced during a particular period of time. This is akin to IDMC’s figure for new displacements reported or detected during a period of time – or per disaster event.
+
+
+
 
