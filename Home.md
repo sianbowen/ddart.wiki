@@ -74,7 +74,7 @@ When IDMC produces its country-level IDP figures, particularly for displacement 
 
 BASIC DISPLACEMENT METRICS
 
-The two most well know metrics IDMC publishes are: 1) the number of people displaced at a given moment in time (usually 31 December); and 2) the number of (new) displacements that have occurred during the course of a given year. These two metrics are analogous to the concepts of prevalence and incidence•	
+The two most well know metrics IDMC publishes are: 1) the number of people displaced at a given moment in time (usually 31 December); and 2) the number of (new) displacements that have occurred during the course of a given year. These two metrics are similar to the concepts of prevalence and incidence	
 
 Prevalence refers to the number of people or the fraction of the population affected at a specific point in time. This corresponds with IDMC’s figures for the total number of IDPs in a country as of 31 December. 
 
