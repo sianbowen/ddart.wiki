@@ -28,6 +28,8 @@ The key elements of this definition are:
 •	The involuntary character of the movement. 
 •	The fact that such movement takes place within national borders. 
 
+Triggers of displacement: see Nigeria model example at http://internal-displacement.org/static_content/ddart/nigeria-root-causes.jpg  
+
 Internally displaced people include, but are not limited to:
 •	Families caught between warring parties and having to flee their homes under relentless bombardments or the threat of armed attacks, whose own governments may be responsible for displacing them
 •	Residents of poor neighborhoods rendered unsafe and uninhabitable, at least temporarily, by the impacts of weather-related, geophysical or technological hazards
@@ -46,11 +48,16 @@ Attaining a durable solution to internal displacement is a process that can be a
 •	in the area where IDPs have taken refuge (local integration); or
 •	elsewhere in the country (relocation)
 
+http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png  
+
+
 HOW WE GATHER DATA/INFORMATION
 
 IDMC obtains data on displacement from a variety of different sources. In the last few years alone, we’ve analysed data from more than 1,500 different data sources. 
 
-IDMC’s team of monitoring experts then analyse the data and, when possible, map it onto the corresponding part of our data model (See link to images)
+IDMC’s team of monitoring experts then analyse the data and, when possible, map it onto the corresponding part of our data model 
+http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png  
+
 
 Sometimes the data corresponds directly, such as when our providers collect information on the number of displaced people in a given location at a given point in time, or the number of people who have been displaced since the occurrence of a disaster. Other times, especially to account for gaps, we have to transform the data in order to produce our basic displacement metrics. This when we bring all of the raw data into common units of analysis, such as the number of new displacements or returns during a given period of time or the number of displaced people as of a specific moment in time. For example, in many cases we have to convert “households”, “homes” and “families” into an estimated number of displaced people.
 
