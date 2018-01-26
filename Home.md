@@ -49,7 +49,7 @@ Attaining a durable solution to internal displacement is a process that can be a
 •	elsewhere in the country (relocation)
 
 http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png  
-
+![](http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png)
 
 HOW WE GATHER DATA/INFORMATION
 
