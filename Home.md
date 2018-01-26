@@ -29,6 +29,7 @@ The key elements of this definition are:
 •	The fact that such movement takes place within national borders. 
 
 Triggers of displacement: see Nigeria model example at http://internal-displacement.org/static_content/ddart/nigeria-root-causes.jpg  
+![Image](http://internal-displacement.org/static_content/ddart/nigeria-root-causes.jpg)
 
 Internally displaced people include, but are not limited to:
 •	Families caught between warring parties and having to flee their homes under relentless bombardments or the threat of armed attacks, whose own governments may be responsible for displacing them
