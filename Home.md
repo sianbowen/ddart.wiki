@@ -5,7 +5,7 @@ We challenge you to develop a piece of digital art to capture the essence of int
 
 Appropriate digital art could be
 
-•	an online game
+•	an online experience (life as an IDP)
 •	an animation
 •	a digital story telling platform
 •	a Virtual and Augmented reality project
