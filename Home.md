@@ -1,4 +1,4 @@
-Welcome to the ddart wiki!
+# Welcome to the ddart wiki!
 
 The Challenge
 
@@ -7,9 +7,13 @@ We challenge you to develop a form of digital art to capture the essence of inte
 Appropriate digital art could be
 
 •	an online experience (life as an IDP)
+
 •	an animation
+
 •	a digital story telling platform
+
 •	a Virtual and Augmented reality project
+
 
 BACKGROUND
 
@@ -31,6 +35,8 @@ The key elements of this definition are:
 
 Triggers of displacement: see Nigeria model example at http://internal-displacement.org/static_content/ddart/nigeria-root-causes.jpg  
 
+![Nigeria model image](http://internal-displacement.org/static_content/ddart/nigeria-root-causes.jpg)
+
 Internally displaced people include, but are not limited to:
 •	Families caught between warring parties and having to flee their homes under relentless bombardments or the threat of armed attacks, whose own governments may be responsible for displacing them
 •	Residents of poor neighborhoods rendered unsafe and uninhabitable, at least temporarily, by the impacts of weather-related, geophysical or technological hazards
@@ -45,20 +51,23 @@ Some of the typical needs and protection risks that arise in internal displaceme
 
 Achieving a durable solution to internal displacement means that IDPs no longer have any specific assistance and protection needs that are directly linked to their displacement and can enjoy their human rights without discrimination on account of their displacement.
 Attaining a durable solution to internal displacement is a process that can be achieved through sustainable integration:
+
 •	back in the place of origin (return)
+
 •	in the area where IDPs have taken refuge (local integration); or
+
 •	elsewhere in the country (relocation)
 
-http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png  
-![](http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png)
+
+
 
 HOW WE GATHER DATA/INFORMATION
 
 IDMC obtains data on displacement from a variety of different sources. In the last few years alone, we’ve analysed data from more than 1,500 different data sources. 
-
+# 
 IDMC’s team of monitoring experts then analyse the data and, when possible, map it onto the corresponding part of our data model 
 http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png  
-
+![Displacement data model](http://internal-displacement.org/static_content/ddart/2-1-displacement-model-01.png )
 
 Sometimes the data corresponds directly, such as when our providers collect information on the number of displaced people in a given location at a given point in time, or the number of people who have been displaced since the occurrence of a disaster. Other times, especially to account for gaps, we have to transform the data in order to produce our basic displacement metrics. This when we bring all of the raw data into common units of analysis, such as the number of new displacements or returns during a given period of time or the number of displaced people as of a specific moment in time. For example, in many cases we have to convert “households”, “homes” and “families” into an estimated number of displaced people.
 
