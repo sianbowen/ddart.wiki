@@ -16,7 +16,7 @@ The 20th anniversary of the Guiding Principles which is celebrated in 2018, cons
 
 Millions of people are forced to flee their homes or places of habitual residence each year, including in the context of conflict, violence, development projects, disasters and climate change, and remain displaced within their countries of residence. Millions more live in situations of protracted displacement or face chronic displacement risk.
 
-As of the end of 2016, 40.3 million people were living in internal displacement because of conflict and violence. This is a crisis of enormous proportion and yet, the world is largely unaware. 
+As of the end of 2016, 40.3 million people were living in internal displacement because of conflict and violence. This is a crisis of enormous proportion and yet, the world is largely unaware. There are twice as many IDPs worldwide than there are refugees, however the issue remains underreported and awareness is low. In addition internal displacement can spill over into cross border displacement, whether it be as a refugee or migrant, so it is key that the entire trajectory and implications of displacement are understood across the spectrum of movement. 
 
 Though women and children often make up the majority of the internally displaced, their particular protection, assistance and reintegration or relocation needs are often overlooked or not addressed with priority. National authorities are also responsible for ensuring the specific concerns of groups including women heads of household, unaccompanied minors, persons with disabilities, and the elderly, are taken into account and addressed. Marginalised groups are disproportionately affected and often experience discrimination, including minority ethnic groups, indigenous populations, the rural poor and informal settlers in urban areas.
 
@@ -29,7 +29,6 @@ The key elements of this definition are:
 •	The fact that such movement takes place within national borders. 
 
 Triggers of displacement: see Nigeria model example at http://internal-displacement.org/static_content/ddart/nigeria-root-causes.jpg  
-![Image](http://internal-displacement.org/static_content/ddart/nigeria-root-causes.jpg)
 
 Internally displaced people include, but are not limited to:
 •	Families caught between warring parties and having to flee their homes under relentless bombardments or the threat of armed attacks, whose own governments may be responsible for displacing them
