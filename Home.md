@@ -2,7 +2,7 @@ Welcome to the ddart wiki!
 
 The Challenge
 
-We challenge you to develop a form of digital art to capture the essence of internal displacement. Those taking the challenge could take one of two tracks. Either illustrating the nature of the movement and the challenges facing IDPs or the second track would illustrate the processes we use to capture the information. 
+We challenge you to develop a form of digital art to capture the essence of internal displacement. Those taking the challenge could take one of two tracks. Either illustrating the nature of internal displacement and the challenges facing IDPs, or the second track would illustrate the processes we use to capture the information. 
 
 Appropriate digital art could be
 
